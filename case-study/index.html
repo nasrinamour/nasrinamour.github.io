@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Closer, always campaign</title>
+<meta name="claude:search" content="A scrolling visual case study of Closer, always, a launch campaign for the fictional internet brand Kisiwa Connect. It opens on film footage, then shows the problem, the idea, a message that changes for each audience, a phone with 30 tappable posts and captions, two promo videos and the marketer's role. The full written plan opens on the same page. Forest green, sage and cream, with island shapes.">
+<meta name="description" content="A visual case study of Closer, always: a 30-day launch campaign for Kisiwa Connect, a fictional internet brand.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+
+<header class="nav" id="nav">
+  <a href="#story" aria-label="Kisiwa Connect, back to the start"><img src="img/primary-color.svg" alt="" width="133" height="36"></a>
+  <a class="btn small" href="#full-plan" id="nav-plan">Full plan</a>
+</header>
+
+<main id="story">
+
+<section class="hero" aria-label="The campaign film">
+  <video id="loop" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <div class="hero-text">
+    <h1>Closer, always.</h1>
+    <p>A 30-day launch campaign for Kisiwa Connect, a concept internet brand for Tanzania.</p>
+    <div class="row">
+      <button class="btn light" id="play-film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Play the film</button>
+      <button class="btn ghost" id="pause-loop" aria-pressed="false">Pause background</button>
+    </div>
+  </div>
+</section>
+
+<section class="problem band">
+  <div class="wrap">
+    <h2>Four networks already hold almost everyone.</h2>
+    <div class="arches" role="img" aria-label="Tanzania telecom subscriptions, September 2026. The four largest operators hold 33.3, 28.8, 19.7 and 16.8 percent. Everyone else holds about 1.5 percent.">
+      <i style="--w:33.33"><b>33.3%</b></i><i style="--w:28.76"><b>28.8%</b></i><i style="--w:19.68"><b>19.7%</b></i><i style="--w:16.76"><b>16.8%</b></i><i class="us" style="--w:1.47"></i>
+    </div>
+    <div class="under"><p class="big">So a new brand can’t win by being the loudest. It can win by being the easiest to talk to.</p>
+    <p class="note">The thin strip on the right is everyone else: about 1.5%. Share of telecom subscriptions in Tanzania, September 2026. Source: <a href="https://www.tanzaniainvest.com/telecoms/telecom-subscriptions-q3-2026" target="_blank" rel="noopener">TanzaniaInvest, from regulator figures</a>.</p></div>
+  </div>
+</section>
+
+<section class="idea" id="idea">
+  <div class="stick">
+    <h2>The water between islands<br class="w"> is a doorway, not a gap.</h2>
+    <svg viewBox="-40 -2 186 50" id="isles" role="img" aria-label="Two islands move together. The space they share becomes a doorway to the sea.">
+      <defs>
+        <clipPath id="left"><path id="lp" d="M0 46V32A32 32 0 0 1 64 32V46Z"/></clipPath>
+        <clipPath id="right"><path id="rp" d="M42 46V32A32 32 0 0 1 106 32V46Z"/></clipPath>
+      </defs>
+      <path id="l" d="M0 46V32A32 32 0 0 1 64 32V46Z" fill="#FBFADA"/>
+      <path id="r" d="M42 46V32A32 32 0 0 1 106 32V46Z" fill="#ADBC9F"/>
+      <g clip-path="url(#left)"><g clip-path="url(#right)"><rect x="0" y="-2" width="106" height="50" fill="#436850"/><image href="img/ferry.jpg" x="21" y="4" width="80" height="45" preserveAspectRatio="xMidYMid slice"/></g></g>
+    </svg>
+    <p>Kisiwa means island. When two islands meet, the space they share becomes a door.</p>
+  </div>
+</section>
+
+<section class="message" id="message">
+  <img id="m-img" src="img/home.jpg" alt="">
+  <div class="m-text">
+    <h2><span id="m-who">The family,</span><br>a little closer.</h2>
+    <p id="m-line" aria-live="polite"></p>
+    <div class="row" id="m-tabs" role="group" aria-label="Choose an audience"></div>
+  </div>
+</section>
+
+<section class="plan band" id="plan">
+  <div class="wrap two">
+    <div class="p-text">
+      <h2>Thirty days.<br>One post a day.</h2>
+      <p class="lead">Tap a post in the phone to read its caption.</p>
+      <div id="weeks" role="group" aria-label="Choose a week"></div>
+      <p class="note">Concept posts for a fictional brand. None of them has been published.</p>
+    </div>
+    <div class="phone" id="phone">
+      <div class="screen">
+        <div id="feed">
+          <div class="acct"><img src="favicon.svg" alt="" width="56" height="56"><div><b>kisiwaconnect.sample</b><span>Fictional portfolio brand</span><span>Mobile, home and business internet.</span></div></div>
+          <div id="grid"></div>
+        </div>
+        <article id="post" hidden aria-live="polite"></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="films band">
+  <div class="wrap">
+    <h2>Two short videos, two different jobs.</h2>
+    <div class="reels">
+      <figure><div class="reel"><video id="v1" src="video/promo-1.mp4" poster="img/promo-1.jpg" preload="none" playsinline controls></video></div><figcaption><h3>Need internet?</h3><p>15 seconds. Shows home, mobile and business internet to people who don’t know the brand yet.</p></figcaption></figure>
+      <figure><div class="reel"><video id="v2" src="video/promo-2.mp4" poster="img/promo-2.jpg" preload="none" playsinline controls></video></div><figcaption><h3>Running a business?</h3><p>25 seconds. Speaks to shop owners about payments, orders and customers who are left waiting.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="goal band">
+  <div class="wrap">
+    <h2><span class="huge">300</span> conversations</h2>
+    <p class="big">That is the number I would watch. Not likes, not views.</p>
+    <ol>
+      <li><b>50,000</b>people reached</li><li><b>1,000</b>taps to WhatsApp or the website</li><li class="on"><b>300</b>conversations</li><li><b>30</b>new customers</li>
+    </ol>
+    <p class="note">These are planning targets I set for a 30-day launch, not results. The campaign is a concept and has not run. Each new lead would go into <span>the CRM I planned for this brand</span>, with a follow-up due the next day.</p>
+  </div>
+</section>
+
+<section class="role band">
+  <div class="wrap">
+    <h2>I directed it. AI tools helped me make it.</h2>
+    <div class="cols">
+      <div><h3>What I did</h3><ul><li>Set the brief and the direction</li><li>Chose the five brand colours and approved the logo</li><li>Generated the film’s four main clips</li><li>Reviewed the work and sent back what did not fit the brand</li></ul></div>
+      <div><h3>What AI tools did</h3><ul><li>ChatGPT drafted the film script</li><li>Claude drafted the text, drew the designs, edited the videos and built this page</li><li>ElevenLabs generated the photos</li><li>Google Flow made the film clips</li></ul></div>
+    </div>
+    <blockquote><p>At first, I had a lot of ideas and information in my head, but I didn’t know how to organise them. This project taught me how to turn an idea into something real, step by step. Now I’m confident in what I’ve learned and experienced.</p><footer>Nasrin Mohammed Amour</footer></blockquote>
+  </div>
+</section>
+
+</main>
+
+<article id="full-plan" class="doc" hidden>
+<div class="doc-in"><a class="btn small back" href="#story">Back to the story</a>
+<h1>Closer, always: Kisiwa Connect campaign case study</h1>
+<p>By Nasrin Mohammed Amour, December 2026</p>
+<p><strong>Kisiwa Connect is a fictional Tanzanian internet brand, created as a portfolio concept. This campaign has not run, so there are targets here but no results.</strong></p>
+<p><img src="img/plan-film.jpg" alt="Four moments from the Closer, always film: the coast, a student, a shop owner and the logo ending"></p>
+<h2>The campaign at a glance</h2>
+<p>“Closer, always.” is a 30-day launch campaign for a new internet brand. It asks people to start a conversation, not to buy a package on the first day, because a new brand has to earn trust first.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Part">Goal</td>
+<td data-l="Decision">Introduce the brand and turn interest into real conversations</td>
+</tr>
+<tr>
+<td data-l="Part">Audience</td>
+<td data-l="Decision">Families at home, students, and small businesses</td>
+</tr>
+<tr>
+<td data-l="Part">Problem</td>
+<td data-l="Decision">People worry about choosing the wrong plan and getting no help later</td>
+</tr>
+<tr>
+<td data-l="Part">Main message</td>
+<td data-l="Decision">The people and opportunities that matter feel closer, and a real person helps you connect</td>
+</tr>
+<tr>
+<td data-l="Part">Tagline</td>
+<td data-l="Decision">Closer, always.</td>
+</tr>
+<tr>
+<td data-l="Part">Channels</td>
+<td data-l="Decision">Instagram, Facebook, WhatsApp and the website</td>
+</tr>
+<tr>
+<td data-l="Part">Main action</td>
+<td data-l="Decision">Talk to our team</td>
+</tr>
+<tr>
+<td data-l="Part">Length</td>
+<td data-l="Decision">30 days, 30 posts, 4 weekly themes</td>
+</tr>
+</tbody></table>
+<h2>The problem</h2>
+<p>A new brand cannot win this market by being the loudest. Four operators hold about 98.5% of Tanzania’s telecom subscriptions, based on <a href="https://www.tanzaniainvest.com/telecoms/telecom-subscriptions-q3-2026" target="_blank" rel="noopener">regulator figures for September 2026</a>.</p>
+<p>The market still has room to grow. The same report puts smartphone penetration at 47.88%. <a href="https://datareportal.com/reports/digital-2027-tanzania" target="_blank" rel="noopener">DataReportal</a> estimates that 31.2% of people used the internet at the end of 2026.</p>
+<p>So the campaign does not compete on speed or price. It competes on a simpler promise: clear words and a person who helps.</p>
+<h2>The audience</h2>
+<p>I chose three groups because they match the three services: home, mobile and business internet. Their needs below are working assumptions. They do not come from customer interviews, which would be the first step for a real client.</p>
+<table>
+<thead>
+<tr>
+<th>Audience</th>
+<th>What they need</th>
+<th>The question in their mind</th>
+<th>What we say</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Audience">Families at home</td>
+<td data-l="What they need">One dependable connection for school, work and calls</td>
+<td data-l="The question in their mind">“Will someone help me if it stops?”</td>
+<td data-l="What we say">The family, a little closer.</td>
+</tr>
+<tr>
+<td data-l="Audience">Students</td>
+<td data-l="What they need">Mobile internet for study and friends, chosen with care</td>
+<td data-l="The question in their mind">“Which plan really fits me?”</td>
+<td data-l="What we say">The lecture, a little closer.</td>
+</tr>
+<tr>
+<td data-l="Audience">Small businesses</td>
+<td data-l="What they need">Payments, orders and customers without delays</td>
+<td data-l="The question in their mind">“Who do I call?”</td>
+<td data-l="What we say">The shop, a little closer.</td>
+</tr>
+</tbody></table>
+<h2>The main message</h2>
+<p><strong>Kisiwa Connect brings the people and opportunities that matter closer, with a real person behind every connection.</strong></p>
+<p>Three rules keep every post honest:</p>
+<ul>
+<li>Use everyday words. No technical language.</li>
+<li>Make no promise we cannot prove. No “fastest” and no “best price”.</li>
+<li>Give people time to decide. No false urgency.</li>
+</ul>
+<h2>The creative idea</h2>
+<p><strong>The water between islands is a doorway, not a gap.</strong> Kisiwa means “island” in Swahili. In the logo, two islands meet and the space they share becomes a doorway.</p>
+<p>The campaign turns that idea into one flexible line. Only the first words change: the family, the lecture, the shop or the team, “a little closer”. Each group sees its own life, and every ad still looks like one brand.</p>
+<p><img src="img/plan-ads.jpg" alt="Three ads with one line changed for each audience: the family, the lecture, your shop"></p>
+<h2>What was made</h2>
+<table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Job in the campaign</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Piece">“Closer, always.” film, 25 seconds, wide and vertical</td>
+<td data-l="Job in the campaign">Opens the campaign with feeling: the coast, a student, a shop owner and a family video call</td>
+</tr>
+<tr>
+<td data-l="Piece">“Need internet?” video, 15 seconds, vertical</td>
+<td data-l="Job in the campaign">Shows the three services quickly: home, mobile and business</td>
+</tr>
+<tr>
+<td data-l="Piece">“Running a business?” video, 25 seconds, vertical</td>
+<td data-l="Job in the campaign">Speaks to shop owners about waiting payments, orders and customers</td>
+</tr>
+<tr>
+<td data-l="Piece">25 social designs: ads, posts and stories</td>
+<td data-l="Job in the campaign">Carry the message to each audience for the rest of the month</td>
+</tr>
+<tr>
+<td data-l="Piece">Smart CRM demo</td>
+<td data-l="Job in the campaign">Keeps each new contact and reminds the team to follow up</td>
+</tr>
+<tr>
+<td data-l="Piece">Customer Intelligence demo</td>
+<td data-l="Job in the campaign">Studies customer data to decide what to improve next</td>
+</tr>
+</tbody></table>
+<p><img src="img/plan-promo.jpg" alt="Moments from the two vertical videos: Need internet? and Running a business?"></p>
+<h2>The channels</h2>
+<p>Each channel has one job, so the same post is not simply copied everywhere.</p>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Job</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Channel">Facebook</td>
+<td data-l="Job">Reach families and business owners</td>
+<td data-l="Why">The larger audience: ads could reach about <a href="https://datareportal.com/reports/digital-2027-tanzania" target="_blank" rel="noopener">8.60 million users in Tanzania</a> in late 2026</td>
+</tr>
+<tr>
+<td data-l="Channel">Instagram</td>
+<td data-l="Job">Show the brand through video, stories and tips</td>
+<td data-l="Why">About 4.55 million users in the same report, and a good home for visual work</td>
+</tr>
+<tr>
+<td data-l="Channel">WhatsApp</td>
+<td data-l="Job">Answer questions one to one</td>
+<td data-l="Why">It fits the promise of talking to a person. This is an assumption to test</td>
+</tr>
+<tr>
+<td data-l="Channel">Website</td>
+<td data-l="Job">Explain the three services and collect enquiries</td>
+<td data-l="Why">One clear place to send people who want details first</td>
+</tr>
+</tbody></table>
+<p>The plan works with unpaid posts. If a client had an advertising budget, I would start by putting 50% behind the film, 30% behind the three audience ads and 20% behind messages from people who already showed interest. After week 1, I would move money to whatever starts the most conversations.</p>
+<h2>From first view to customer</h2>
+<ol>
+<li><strong>Notice.</strong> A person sees the film or a short video.</li>
+<li><strong>Recognise.</strong> They see a post about their own life, such as a lecture or a shop.</li>
+<li><strong>Ask.</strong> They send a message or fill in the website form.</li>
+<li><strong>Follow up.</strong> The team adds them to the CRM with the channel they came from. The CRM creates a “Make first contact” task for the next day and suggests a message.</li>
+<li><strong>Choose.</strong> A person explains the options. The CRM sets the next follow-up, two or three days later.</li>
+<li><strong>Stay.</strong> A welcome check-in is due seven days after they join.</li>
+</ol>
+<p>The CRM never sends messages by itself. It reminds a person to do it, and it records whether the contact agreed to receive marketing.</p>
+<h2>The 30-day content plan</h2>
+<p>Each week moves people one step closer to a conversation. All 30 captions are below, after the sources.</p>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Theme</th>
+<th>Goal</th>
+<th>Lead piece</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Week">1 (days 1 to 7)</td>
+<td data-l="Theme">Meet us</td>
+<td data-l="Goal">Learn the name, the idea and the services</td>
+<td data-l="Lead piece">“Closer, always.” film</td>
+</tr>
+<tr>
+<td data-l="Week">2 (days 8 to 14)</td>
+<td data-l="Theme">Closer at home and in class</td>
+<td data-l="Goal">Show families and students that we understand their day</td>
+<td data-l="Lead piece">“The lecture, a little closer.” ad</td>
+</tr>
+<tr>
+<td data-l="Week">3 (days 15 to 21)</td>
+<td data-l="Theme">Closer at work</td>
+<td data-l="Goal">Start conversations with business owners</td>
+<td data-l="Lead piece">“Running a business?” video</td>
+</tr>
+<tr>
+<td data-l="Week">4 (days 22 to 30)</td>
+<td data-l="Theme">Choose together</td>
+<td data-l="Goal">Turn interest into messages and enquiries</td>
+<td data-l="Lead piece">“Your world, a little closer.” post</td>
+</tr>
+</tbody></table>
+<h2>How success would be measured</h2>
+<p>The number that matters most is <strong>new conversations with people who want internet</strong>. Likes and views only help to explain it.</p>
+<p>These are planning targets chosen for this exercise. They are not results, forecasts or industry averages. With a real client, I would reset them after seeing the budget and the first week.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>30-day target</th>
+<th>How it was set</th>
+<th>Where to check</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Step">People reached</td>
+<td data-l="30-day target">50,000</td>
+<td data-l="How it was set">Starting assumption</td>
+<td data-l="Where to check">Instagram and Facebook insights</td>
+</tr>
+<tr>
+<td data-l="Step">Taps to WhatsApp or the website</td>
+<td data-l="30-day target">1,000</td>
+<td data-l="How it was set">2% of people reached</td>
+<td data-l="Where to check">Tracked links</td>
+</tr>
+<tr>
+<td data-l="Step">Conversations started</td>
+<td data-l="30-day target">300</td>
+<td data-l="How it was set">30% of taps</td>
+<td data-l="Where to check">WhatsApp and website form</td>
+</tr>
+<tr>
+<td data-l="Step">Leads who agree to a follow-up</td>
+<td data-l="30-day target">150</td>
+<td data-l="How it was set">Half of conversations</td>
+<td data-l="Where to check">CRM</td>
+</tr>
+<tr>
+<td data-l="Step">New customers</td>
+<td data-l="30-day target">30</td>
+<td data-l="How it was set">20% of leads</td>
+<td data-l="Where to check">CRM</td>
+</tr>
+<tr>
+<td data-l="Step">Leads contacted within one day</td>
+<td data-l="30-day target">90%</td>
+<td data-l="How it was set">Our service promise</td>
+<td data-l="Where to check">CRM tasks</td>
+</tr>
+</tbody></table>
+<h3>What I would change, and when</h3>
+<table>
+<thead>
+<tr>
+<th>If this happens</th>
+<th>Then do this</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="If this happens">Many views, few taps</td>
+<td data-l="Then do this">Change the first three seconds and the action line</td>
+</tr>
+<tr>
+<td data-l="If this happens">Many taps, few conversations</td>
+<td data-l="Then do this">Make the first WhatsApp message shorter and easier to answer</td>
+</tr>
+<tr>
+<td data-l="If this happens">Many conversations, few customers</td>
+<td data-l="Then do this">Read the “lost” reasons in the CRM and fix the most common one</td>
+</tr>
+<tr>
+<td data-l="If this happens">One audience replies much more than the others</td>
+<td data-l="Then do this">Give it more posts the next week</td>
+</tr>
+</tbody></table>
+<p>After launch, customer data guides the next campaign. In the fictional sample file, 30% of Mwanza customers had left, against 8% overall. The advice was to check the service there before spending more on advertising.</p>
+<h2>Limits and next steps</h2>
+<p>This is a concept, so some steps are still open:</p>
+<ul>
+<li><strong>Research:</strong> interview a few people from each audience and correct the assumptions above.</li>
+<li><strong>Language:</strong> prepare Swahili versions of the captions and have a fluent speaker check them.</li>
+<li><strong>Legal check:</strong> compare the logo with existing operators’ logos and search for trademarks before any real use.</li>
+<li><strong>AI use:</strong> AI tools supported the design, video, writing and apps. The people in the photos and film are AI-generated, so none of them are customers.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.tanzaniainvest.com/telecoms/telecom-subscriptions-q3-2026" target="_blank" rel="noopener">TanzaniaInvest</a>, reporting the Tanzania Communications Regulatory Authority’s figures for the quarter ending September 2026.</li>
+<li><a href="https://datareportal.com/reports/digital-2027-tanzania" target="_blank" rel="noopener">DataReportal, Digital 2027: Tanzania</a>, November 2026. User numbers are estimates.</li>
+</ul>
+<h1>30-day content plan</h1>
+<p><strong>One post a day for 30 days, moving from meeting the brand to choosing a service with help.</strong> Kisiwa Connect is a fictional brand, and these posts have not been published.</p>
+<ul>
+<li><strong>Material:</strong> 25 posts are finished. The other 5 have a finished cover, and the table says what is still to make.</li>
+<li><strong>Captions:</strong> feed captions end with #KisiwaConnect #CloserAlways. If a post is shown publicly, add “Fictional portfolio concept”.</li>
+<li><strong>Real people:</strong> there are no customer stories, because the brand has no customers.</li>
+<li><strong>Posting time:</strong> test midday against early evening in week 1, then keep the better one.</li>
+</ul>
+<h2>Week 1, days 1 to 7: Meet us</h2>
+<p>Goal: people learn the name, the idea and the three services.</p>
+<table class="days">
+<thead>
+<tr>
+<th>Day</th>
+<th>Where</th>
+<th>Caption</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Day">1</td>
+<td data-l="Where">Instagram and Facebook video</td>
+<td data-l="Caption">What if distance was never a barrier? Meet Kisiwa Connect: mobile, home and business internet, with a person to help you. Who would you like to feel closer to today?</td>
+<td data-l="Material">“Closer, always.” film, vertical</td>
+</tr>
+<tr>
+<td data-l="Day">2</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">Kisiwa means island. In our logo, two islands meet and make a doorway. That is how we see the water between us: not a gap, but a way through.</td>
+<td data-l="Material">Logo pattern post</td>
+</tr>
+<tr>
+<td data-l="Day">3</td>
+<td data-l="Where">Instagram story poll</td>
+<td data-l="Caption">Where do you connect most? At home, on the move or at work?</td>
+<td data-l="Material">“Where do you connect most?” story</td>
+</tr>
+<tr>
+<td data-l="Day">4</td>
+<td data-l="Where">Instagram and Facebook video</td>
+<td data-l="Caption">Need internet at home? On your phone? At work? Tell us where you need it, and we will start from there.</td>
+<td data-l="Material">“Need internet?” video</td>
+</tr>
+<tr>
+<td data-l="Day">5</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">A small tip for today: take your router out of the cupboard. Put it somewhere open and high, near the middle of your home. Walls and doors can weaken the signal. Where is yours now?</td>
+<td data-l="Material">Router tip post</td>
+</tr>
+<tr>
+<td data-l="Day">6</td>
+<td data-l="Where">Facebook and Instagram post</td>
+<td data-l="Caption">Some calls are meant to last longer than the tea. Tell us who is at home and how you all use the internet. We will help you find a connection that fits.</td>
+<td data-l="Material">“The family, a little closer.” ad</td>
+</tr>
+<tr>
+<td data-l="Day">7</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">Mobile, home or business? You don’t need the technical words. Send us one sentence about your day, and we will explain which one suits you and why.</td>
+<td data-l="Material">“Which plan fits you?” post</td>
+</tr>
+</tbody></table>
+<h2>Week 2, days 8 to 14: Closer at home and in class</h2>
+<p>Goal: families and students see that we understand their day.</p>
+<table class="days">
+<thead>
+<tr>
+<th>Day</th>
+<th>Where</th>
+<th>Caption</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Day">8</td>
+<td data-l="Where">Instagram post</td>
+<td data-l="Caption">The lecture, the group chat and the message from home. Your phone carries all of it. Tell us how you study, and let’s find the plan that fits.</td>
+<td data-l="Material">“The lecture, a little closer.” ad</td>
+</tr>
+<tr>
+<td data-l="Day">9</td>
+<td data-l="Where">Instagram story</td>
+<td data-l="Caption">Studying late? Download your files before the evening.</td>
+<td data-l="Material">“Studying late?” story</td>
+</tr>
+<tr>
+<td data-l="Day">10</td>
+<td data-l="Where">Facebook and Instagram post</td>
+<td data-l="Caption">Have a question about your connection? Ask a real person. No question is too small, and we will answer in plain words. Send us a message.</td>
+<td data-l="Material">“Talk to a real person.” post</td>
+</tr>
+<tr>
+<td data-l="Day">11</td>
+<td data-l="Where">Facebook and Instagram picture series</td>
+<td data-l="Caption">Choosing home internet? Ask these five questions first. 1. What will I pay each month? 2. What does installation cost? 3. Is there a data limit? 4. Who helps me if it stops? 5. Can I move it to a new home? Save this for later.</td>
+<td data-l="Material">Cover ready. To make: 5 more pictures</td>
+</tr>
+<tr>
+<td data-l="Day">12</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">The crossing is shorter in good company. Who do you message first when the boat leaves?</td>
+<td data-l="Material">“The crossing is shorter in good company.” post</td>
+</tr>
+<tr>
+<td data-l="Day">13</td>
+<td data-l="Where">Instagram and Facebook video</td>
+<td data-l="Caption">Calling family tonight? Sit near the router, close the apps you are not using and put the light in front of you. Now they can really see you smile.</td>
+<td data-l="Material">Cover ready. To make: 15-second tip video</td>
+</tr>
+<tr>
+<td data-l="Day">14</td>
+<td data-l="Where">Instagram story question box</td>
+<td data-l="Caption">What do you wish someone would explain about the internet? Ask us here. We will answer next week.</td>
+<td data-l="Material">“What do you wish someone would explain?” story</td>
+</tr>
+</tbody></table>
+<h2>Week 3, days 15 to 21: Closer at work</h2>
+<p>Goal: small business owners start a conversation with the team.</p>
+<table class="days">
+<thead>
+<tr>
+<th>Day</th>
+<th>Where</th>
+<th>Caption</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Day">15</td>
+<td data-l="Where">Facebook and Instagram video</td>
+<td data-l="Caption">Payments wait. Orders wait. Customers wait. Your business shouldn’t have to. Tell us how your shop works, and let’s talk about business internet.</td>
+<td data-l="Material">“Running a business?” video</td>
+</tr>
+<tr>
+<td data-l="Day">16</td>
+<td data-l="Where">Facebook and Instagram post</td>
+<td data-l="Caption">A customer asks. A supplier calls. An order comes in. Stay in touch with all of them through the working day. What does your shop use the internet for most?</td>
+<td data-l="Material">“Your shop, a little closer.” ad</td>
+</tr>
+<tr>
+<td data-l="Day">17</td>
+<td data-l="Where">Facebook and Instagram picture series</td>
+<td data-l="Caption">Before you choose internet for your business, write down four things: how many people use it, which hours matter most, which jobs stop without it, and who you will call for help. Bring us your list.</td>
+<td data-l="Material">Cover ready. To make: 4 more pictures</td>
+</tr>
+<tr>
+<td data-l="Day">18</td>
+<td data-l="Where">Facebook link post</td>
+<td data-l="Caption">One team, two places, one conversation. If your people work apart, tell us how you share files and hold meetings. We will help you plan the connection.</td>
+<td data-l="Material">“The team, a little closer.” banner</td>
+</tr>
+<tr>
+<td data-l="Day">19</td>
+<td data-l="Where">Instagram and Facebook picture series</td>
+<td data-l="Caption">What happens after you message us? 1. A person reads it. 2. We ask how you use the internet. 3. We explain your options and the costs in writing. 4. You decide in your own time.</td>
+<td data-l="Material">Cover ready. To make: 3 more pictures</td>
+</tr>
+<tr>
+<td data-l="Day">20</td>
+<td data-l="Where">Instagram story quiz</td>
+<td data-l="Caption">True or false? A router works best inside a cupboard. (Answer: false. Open space helps the signal.)</td>
+<td data-l="Material">Question story ready. To make: answer story</td>
+</tr>
+<tr>
+<td data-l="Day">21</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">You asked, and we are answering. Today’s question: “Why is my internet slower in one room?” Often it is distance or thick walls. Try moving the router closer first. If that doesn’t help, ask us.</td>
+<td data-l="Material">“Why is it slower in one room?” post. Change it to a real question from day 14</td>
+</tr>
+</tbody></table>
+<h2>Week 4, days 22 to 30: Choose together</h2>
+<p>Goal: people who know the brand send a message or an enquiry.</p>
+<table class="days">
+<thead>
+<tr>
+<th>Day</th>
+<th>Where</th>
+<th>Caption</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-l="Day">22</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">Your people, your work, your plans. Your world, a little closer. Tell us where you want to begin.</td>
+<td data-l="Material">“Your world, a little closer.” post</td>
+</tr>
+<tr>
+<td data-l="Day">23</td>
+<td data-l="Where">Instagram story with link</td>
+<td data-l="Caption">Home internet that keeps family in the room. Tap to find the right plan.</td>
+<td data-l="Material">“Closer, always.” family story</td>
+</tr>
+<tr>
+<td data-l="Day">24</td>
+<td data-l="Where">Instagram video</td>
+<td data-l="Caption">Learning without limits starts with one lesson. What are you learning this month?</td>
+<td data-l="Material">6-second silent cut of the film, student scene</td>
+</tr>
+<tr>
+<td data-l="Day">25</td>
+<td data-l="Where">Facebook video</td>
+<td data-l="Caption">Every message from a customer is an open door. Is your business ready to answer?</td>
+<td data-l="Material">6-second silent cut of the film, shop scene</td>
+</tr>
+<tr>
+<td data-l="Day">26</td>
+<td data-l="Where">Facebook and Instagram post</td>
+<td data-l="Caption">Ready to talk to us? Have three things near you: your location, the number of people who will connect, and what you use the internet for. That is all we need to begin.</td>
+<td data-l="Material">“Have three things near you” post</td>
+</tr>
+<tr>
+<td data-l="Day">27</td>
+<td data-l="Where">Instagram story poll</td>
+<td data-l="Caption">What stops you from changing your internet? The cost, the time, or not knowing what to choose?</td>
+<td data-l="Material">“What stops you from changing your internet?” story</td>
+</tr>
+<tr>
+<td data-l="Day">28</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">Not sure what to choose? That is a good place to start. Tell us how you use the internet on a normal day. We will compare the options with you, and you can take your time.</td>
+<td data-l="Material">“Not sure? Good. Start here.” post. Answer the top choice from day 27</td>
+</tr>
+<tr>
+<td data-l="Day">29</td>
+<td data-l="Where">Instagram story with link</td>
+<td data-l="Caption">Closer with every crossing. Mobile internet for people on the move. Tap to find your plan.</td>
+<td data-l="Material">“Closer with every crossing.” story</td>
+</tr>
+<tr>
+<td data-l="Day">30</td>
+<td data-l="Where">Instagram and Facebook post</td>
+<td data-l="Caption">Thirty days ago we said hello. Thank you for every question and every message. We are still here, and a person is still answering. Closer, always.</td>
+<td data-l="Material">“Thirty days. Thank you.” post</td>
+</tr>
+</tbody></table>
+</div>
+</article>
+
+<footer class="end">
+  <div class="wrap">
+    <img src="img/vertical-reversed.svg" alt="Kisiwa Connect" width="150">
+    <div><p class="big">Want the details?</p><a class="btn light" href="#full-plan" id="end-plan">Read the full plan</a></div>
+    <p class="note">Kisiwa Connect is a fictional brand and a portfolio concept by Nasrin Mohammed Amour. It has no customers or real services. The people in the photos and film are AI-generated.</p>
+  </div>
+</footer>
+
+<dialog id="player" aria-label="Closer, always film"><button class="btn light small" id="close-film">Close</button><video id="film" controls playsinline preload="none"></video></dialog>
+
+<script src="posts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
