@@ -105,7 +105,7 @@ function open(i, focus = 'back') {
     el('div', { className: 'bar' }, btn('back', 'All posts', () => close(true)), el('span', { textContent: `Day ${p.day} of 30` })),
     el('div', { className: 'pic' }, media),
     el('div', { className: 'scroll' }, el('div', { className: 'cap' },
-      el('div', {}, el('b', { textContent: 'kisiwaconnect.sample ' }), p.caption),
+      el('div', {}, el('b', { textContent: 'kisiwaconnect.concept ' }), p.caption),
       el('small', { textContent: p.where }))),
     el('div', { className: 'bar' }, btn('prev', 'Previous', () => open(i - 1, 'prev'), i === 0), btn('next', 'Next', () => open(i + 1, 'next'), i === POSTS.length - 1)));
   post.hidden = false; feed.inert = true;

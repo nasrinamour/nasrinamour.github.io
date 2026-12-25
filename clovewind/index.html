@@ -235,7 +235,7 @@ footer .in{border-top:1px solid #ffffff40;padding-top:24px;display:flex;flex-wra
   <div class="stage">
     <div class="sell rise" id="sell"><p class="lead">Six island spices in a studded keepsake box, with your own words on the card.</p><a class="btn" href="#order">Order the box</a><p class="safe">If it arrives damaged, we send a new one free.</p></div>
     <div class="mid"><button type="button" class="boxy" id="boxy" aria-label="Close or open the spice box"><img id="boxI" src="img/hero.webp" width="1700" height="1700" fetchpriority="high" alt="An open wooden box with brass studs, holding cloves, cinnamon, cardamom, black pepper, nutmeg and turmeric. A gift card lies beside it."><canvas id="boxC" width="960" height="960" aria-hidden="true"></canvas></button><div id="pops"></div></div>
-    <div class="side"><div class="tag"><div><b>$46</b><span>Delivery included.<br>Sample price.</span></div></div>
+    <div class="side"><div class="tag"><div><b>$46</b><span>Delivery included.</span></div></div>
       <div class="badge"><svg viewBox="0 0 160 160" role="img" aria-label="Six spices, one box"><defs><path id="ring" d="M80 80m-55 0a55 55 0 1 1 110 0a55 55 0 1 1-110 0"/></defs><path fill="var(--clove)" d="M151.0 80.0L157.0 92.2L147.5 101.9L149.5 115.4L137.4 121.7L135.2 135.2L121.7 137.4L115.4 149.5L101.9 147.5L92.2 157.0L80.0 151.0L67.8 157.0L58.1 147.5L44.6 149.5L38.3 137.4L24.8 135.2L22.6 121.7L10.5 115.4L12.5 101.9L3.0 92.2L9.0 80.0L3.0 67.8L12.5 58.1L10.5 44.6L22.6 38.3L24.8 24.8L38.3 22.6L44.6 10.5L58.1 12.5L67.8 3.0L80.0 9.0L92.2 3.0L101.9 12.5L115.4 10.5L121.7 22.6L135.2 24.8L137.4 38.3L149.5 44.6L147.5 58.1L157.0 67.8Z"/><text fill="var(--gold)" style="font:400 17px var(--big);letter-spacing:.6px"><textPath href="#ring" textLength="338">SIX SPICES ✽ ONE BOX ✽ </textPath></text><use href="#mark" x="50" y="50" width="60" height="60" style="color:var(--sun)"/></svg></div></div>
   </div>
   <aside class="note"><b>Marketing note: the first screen</b><p>One promise, one button. The headline sells a feeling, because people buy a gift for a person and not for the grams. The box opens by itself, so the visitor gets the surprise that the receiver will get. The price hangs beside it, so nobody has to search.</p></aside>
@@ -332,7 +332,7 @@ footer .in{border-top:1px solid #ffffff40;padding-top:24px;display:flex;flex-wra
           <div class="hint"><span>Need an idea? Tap one.</span><span id="left"></span></div><div class="chips" id="chips"></div></div>
         <div class="f"><label for="mail">Your email, for delivery news</label><input id="mail" type="email" inputmode="email" maxlength="80" autocomplete="off" aria-describedby="mailE"><p class="err" id="mailE"></p></div>
         <div class="qty"><label for="qty">How many boxes?</label><div class="step"><button type="button" id="less" aria-label="One box fewer">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="10" value="1"><button type="button" id="more" aria-label="One box more">+</button></div></div>
-        <p class="sum"><span>Total, delivery included<br><small>Sample price</small></span><b id="total" aria-live="polite">$46</b></p>
+        <p class="sum"><span>Total, delivery included</span><b id="total" aria-live="polite">$46</b></p>
         <button class="btn" type="submit">Order the box</button>
       </form>
       <div class="done" id="done" tabindex="-1" hidden>
@@ -361,7 +361,7 @@ footer .in{border-top:1px solid #ffffff40;padding-top:24px;display:flex;flex-wra
     <figure><img src="img/closed.webp" width="1300" height="1014" loading="lazy" alt=""></figure>
     <span class="stk" style="left:2%;top:46%;--a:-14deg" data-p=".10"><img src="img/s-cinnamon.webp" alt="" width="360" height="360"></span>
     <span class="stk" style="right:3%;top:52%;--a:12deg;--d:120ms" data-p="-.08"><img src="img/s-nutmeg.webp" alt="" width="360" height="360"></span>
-    <div class="buy"><a class="btn" href="#order">Order the box</a><p class="lead">$46 with delivery, sample price. It takes about two minutes.</p></div>
+    <div class="buy"><a class="btn" href="#order">Order the box</a><p class="lead">$46 with delivery. It takes about two minutes.</p></div>
   </div>
   <aside class="note"><b>Marketing note: the last push</b><p>The button has the same words and the same colour everywhere on the page. Green is kept for ordering, so the eye learns where to go.</p></aside>
   <svg class="torn " style="color:var(--clove)" aria-hidden="true"><use href="#t3"/></svg>
@@ -379,7 +379,7 @@ footer .in{border-top:1px solid #ffffff40;padding-top:24px;display:flex;flex-wra
     <button type="button" class="btn line" id="notesOn2">Show the notes beside each section</button>
   </div>
 </section>
-<footer><div class="in"><a class="logo" href="#main"><svg aria-hidden="true"><use href="#mark"/></svg>Clovewind</a><p>Clovewind is a concept project for a marketing portfolio. The product, price and promises are samples, and the pictures are 3D artwork. This page does not collect anything you type.</p></div></footer>
+<footer><div class="in"><a class="logo" href="#main"><svg aria-hidden="true"><use href="#mark"/></svg>Clovewind</a><p>Clovewind is a concept project for a marketing portfolio. The product, price and promises are part of the concept, and the pictures are 3D artwork. This page does not collect anything you type.</p></div></footer>
 <button type="button" class="btn off" id="notesOff">Hide the notes</button>
 <script>
 {
@@ -403,7 +403,7 @@ for(const id of['sp','tray'])$(id).addEventListener('click',e=>{const b=e.target
 
 /* questions */
 const faq=[
- ['When will it arrive?','Boxes leave within two working days. Most reach Europe and North America in five to nine days, and East Africa in two to four. These are sample times for the demo.'],
+ ['When will it arrive?','Boxes leave within two working days. Most reach Europe and North America in five to nine days, and East Africa in two to four. These times are part of the concept.'],
  ['How long do the spices stay good?','Whole spices keep their best flavour for about two years. Ground turmeric is best within one. Keep the lid closed and the box away from sun and steam.'],
  ['What if they do not cook much?','Then start with tea. A clove, a crushed cardamom pod and a piece of cinnamon in a hot cup is all it takes.'],
  ['Can I send it straight to them?','Yes. The box goes to their door with your card on top, and no price inside.'],
@@ -487,7 +487,7 @@ $('f').addEventListener('submit',e=>{
  if(bad.length){$(bad[0]).focus();return}
  const q=clean();
  $('doneT').textContent='Your card for '+val('to')+' is ready';
- $('doneL').replaceChildren(...[['For',val('to')],['Message',val('msg')],['From',val('from')],['Boxes',q],['Total','$'+PRICE*q+', sample price']].flatMap(([a,b])=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=a;d.textContent=b;return[t,d]}));
+ $('doneL').replaceChildren(...[['For',val('to')],['Message',val('msg')],['From',val('from')],['Boxes',q],['Total','$'+PRICE*q]].flatMap(([a,b])=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=a;d.textContent=b;return[t,d]}));
  $('f').hidden=true;$('okInk').hidden=false;if(!calm)$('okInk').animate([{opacity:0,transform:'scale(1.9)'},{opacity:1,transform:'none'}],{duration:300,easing:'cubic-bezier(.23,1,.32,1)'});$('done').hidden=false;$('done').focus({preventScroll:true});$('done').scrollIntoView({block:'center'});
 });
 $('again').onclick=()=>{$('f').reset();Object.keys(rules).forEach(i=>{$(i+'E').textContent='';$(i).removeAttribute('aria-invalid')});draw();$('done').hidden=true;$('okInk').hidden=true;$('f').hidden=false;$('to').focus()};
